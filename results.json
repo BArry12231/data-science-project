@@ -1,0 +1,32 @@
+{
+  "setosa": {
+    "count": 50,
+    "mean_petal_length_cm": 1.464,
+    "mean_petal_width_cm": 0.244,
+    "min_petal_length_cm": 1.0,
+    "q1_petal_length_cm": 1.4,
+    "median_petal_length_cm": 1.5,
+    "q3_petal_length_cm": 1.575,
+    "max_petal_length_cm": 1.9
+  },
+  "versicolor": {
+    "count": 50,
+    "mean_petal_length_cm": 4.26,
+    "mean_petal_width_cm": 1.326,
+    "min_petal_length_cm": 3.0,
+    "q1_petal_length_cm": 4.0,
+    "median_petal_length_cm": 4.35,
+    "q3_petal_length_cm": 4.6,
+    "max_petal_length_cm": 5.1
+  },
+  "virginica": {
+    "count": 50,
+    "mean_petal_length_cm": 5.552,
+    "mean_petal_width_cm": 2.026,
+    "min_petal_length_cm": 4.5,
+    "q1_petal_length_cm": 5.1,
+    "median_petal_length_cm": 5.55,
+    "q3_petal_length_cm": 5.875,
+    "max_petal_length_cm": 6.9
+  }
+}
