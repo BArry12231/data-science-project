@@ -3,6 +3,8 @@
 import argparse
 import json
 from pathlib import Path
+from urllib.error import URLError
+from urllib.request import urlopen
 
 import matplotlib
 matplotlib.use('Agg')
@@ -30,7 +32,15 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--data', default=SOURCE, help='Optional local copy of the IBM course CSV.')
     args = parser.parse_args()
-    data = pd.read_csv(args.data)
+    if args.data == SOURCE:
+        try:
+            with urlopen(SOURCE, timeout=20) as response:
+                data = pd.read_csv(response)
+        except (URLError, TimeoutError) as error:
+            parser.exit(1, f'IBM dataset download failed: {error}\n'
+                        'Download the course CSV linked in the README and retry with --data PATH.\n')
+    else:
+        data = pd.read_csv(args.data)
     train, test = train_test_split(data, test_size=0.15, random_state=1)
     scores = {}
     for name, columns in [('living_area', ['sqft_living']), ('eleven_features', FEATURES)]:

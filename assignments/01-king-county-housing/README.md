@@ -22,9 +22,11 @@ The sales come from one county and an earlier market. A random split mixes sales
 
 ## Run
 
+Save the IBM Skills Network course CSV linked above as `housing.csv`, then run:
+
 ```sh
 python -m pip install -r requirements.txt
-python analysis.py
+python analysis.py --data housing.csv
 ```
 
-To use a local copy, pass `--data /path/to/housing.csv`. The script regenerates both PNGs and `results.json`.
+Running `python analysis.py` tries to fetch the CSV directly. Both commands regenerate the PNGs and `results.json`.
