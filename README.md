@@ -1,4 +1,13 @@
-# Iris petal measurements
+# CISC7204 Data Science Projects
+
+| Project | Material |
+| --- | --- |
+| Semester project · E-bike governance in Guangzhou | [Methods, aggregate data, analysis, and figures](semester-project/) |
+| Assignment 01 · House sales in King County | [Housing analysis and figures](assignments/01-king-county-housing/) |
+| Assignment 02 · Automobile sales during recessions | [Notebook, dashboard, and figures](assignments/02-automobile-sales/) |
+| Practice 09 · Iris petal measurements | Reproduction and figures below |
+
+## Practice 09 · Iris petal measurements
 
 ## Question
 

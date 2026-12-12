@@ -1,0 +1,13 @@
+{
+  "rows": 21613,
+  "test_rows": 3242,
+  "correlation_living_area_price": 0.702,
+  "held_out_r_squared": {
+    "living_area": 0.491,
+    "eleven_features": 0.6479
+  },
+  "waterfront_median_usd": {
+    "no": 450000.0,
+    "yes": 1400000.0
+  }
+}

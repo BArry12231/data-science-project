@@ -1,0 +1,17 @@
+dimension,label,count
+speaker,Residents,12451
+speaker,E-bike owners,4559
+speaker,Potential riders,1271
+speaker,Pedestrians,1169
+speaker,Motor-vehicle drivers or passengers,467
+speaker,Government departments,211
+speaker,News media,88
+speaker,Visitors,75
+speaker,E-bike owners and motor-vehicle occupants,23
+stance,Neutral,4084
+stance,Negative evaluation only,4057
+stance,Opposed to e-bikes,3386
+stance,Unclear stance,2868
+stance,Support official controls,2244
+stance,Unclear about enforcement rules,1941
+stance,Support e-bikes,1734

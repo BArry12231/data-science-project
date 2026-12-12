@@ -1,0 +1,32 @@
+{
+  "records": 528,
+  "first_year": 1980,
+  "last_year": 2023,
+  "recession_records": 113,
+  "mean_sales": {
+    "0": 2816.75,
+    "1": 648.52
+  },
+  "by_type": {
+    "Supermini": {
+      "Outside recession": 2495.24,
+      "Recession": 659.27
+    },
+    "Executive": {
+      "Outside recession": 2686.44,
+      "Recession": 564.0
+    },
+    "Small family": {
+      "Outside recession": 2752.66,
+      "Recession": 650.73
+    },
+    "Sports": {
+      "Outside recession": 2910.64,
+      "Recession": 170.33
+    },
+    "Medium family": {
+      "Outside recession": 2981.5,
+      "Recession": 674.85
+    }
+  }
+}
